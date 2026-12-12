@@ -1,0 +1,13 @@
+[project]
+name = "jsonl-sampler"
+version = "0.1.0"
+description = "Fixed-seed JSONL sampler with label balance reporting."
+authors = [{ name = "iking475" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+jsample = "jsample.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
